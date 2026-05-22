@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rangesh Mishra | Personal Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="stylee.css">
+</head>
+<body>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark and light mode">☀</button>
+
+    <nav class="navbar">
+        <a href="#" class="brand">Rangesh Mishra</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#highlights">Highlights</a>
+            <a href="#timeline">Timeline</a>
+            <a href="#case-study">Case Study</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <header class="hero container">
+        <div class="hero-grid">
+            <div class="hero-copy">
+                <span class="eyebrow">Personal profile</span>
+                <h1>Rangesh Mishra</h1>
+                <p class="hero-text">Athlete, captain, event creator, and aspiring engineer building a strong foundation in AI, leadership, and teamwork.</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="button button-primary">Contact me</a>
+                    <a href="#highlights" class="button button-secondary">View highlights</a>
+                </div>
+            </div>
+
+            <div class="hero-card">
+                <div class="hero-card__badge">Kolkata, India</div>
+                <img class="hero-image" src="images/profile pic.jpg" alt="Rangesh Mishra with trophy" loading="lazy">
+                <div class="hero-card__meta">
+                    <strong>School team captain</strong>
+                    <span>Future engineer with AI ambitions</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="page-layout container">
+        <aside class="panel profile-panel">
+            <div class="panel-inner">
+                <p class="panel-label">About me</p>
+                <h2>Driven, focused, and competitive</h2>
+                <p>I completed my schooling at GD Goenka Public School, Dakshineswar. I am passionate about cricket, football, leadership, and building an AI-powered future.</p>
+
+                <div class="stats-grid">
+                    <div>
+                        <strong class="counter" data-target="1">0</strong>
+                        <span>Football trophy</span>
+                    </div>
+                    <div>
+                        <strong class="counter" data-target="2">0</strong>
+                        <span>Cricket podiums</span>
+                    </div>
+                    <div>
+                        <strong class="counter" data-target="10">0</strong>
+                        <span>Leadership events</span>
+                    </div>
+                </div>
+
+                <div class="profile-image-wrapper">
+                    <img class="profile-image" src="images/football.jpg" alt="Football action" loading="lazy">
+                    <img class="profile-image" src="images/football2.jpg" alt="Football field" loading="lazy">
+                </div>
+            </div>
+        </aside>
+
+        <div class="content-grid">
+            <div class="row-grid">
+                <section class="panel" id="about">
+                    <div class="panel-inner">
+                        <p class="panel-label">Who I am</p>
+                        <h2>Combining sport discipline with engineering ambition</h2>
+                        <p>My school journey has been defined by teamwork, discipline, and helping others perform their best. I believe the same mindset that wins on the field can build better AI systems and stronger communities.</p>
+                    </div>
+                </section>
+
+                <section class="panel" id="highlights">
+                    <div class="panel-inner">
+                        <p class="panel-label">Highlights</p>
+                        <div class="feature-grid">
+                            <article class="feature-card">
+                                <span class="feature-number">01</span>
+                                <h3>Football leadership</h3>
+                                <p>Led the school football team to its first-ever trophy through unity, strategy, and persistence.</p>
+                            </article>
+                            <article class="feature-card">
+                                <span class="feature-number">02</span>
+                                <h3>Cricket resilience</h3>
+                                <p>Helped the cricket team achieve back-to-back top-three finishes with preparation and team focus.</p>
+                            </article>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="panel skills-panel" id="skills">
+                <div class="panel-inner">
+                    <p class="panel-label">Skill strength</p>
+                    <h2>Core abilities built through sport and execution</h2>
+
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Leadership</span><strong>95%</strong></div>
+                            <div class="skill-track"><span style="--level: 95%"></span></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Team Strategy</span><strong>93%</strong></div>
+                            <div class="skill-track"><span style="--level: 93%"></span></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Discipline</span><strong>92%</strong></div>
+                            <div class="skill-track"><span style="--level: 92%"></span></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>Event Management</span><strong>95%</strong></div>
+                            <div class="skill-track"><span style="--level: 95%"></span></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-info"><span>AI Curiosity</span><strong>89%</strong></div>
+                            <div class="skill-track"><span style="--level: 89%"></span></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel timeline-panel" id="timeline">
+                <div class="panel-inner">
+                    <p class="panel-label">Achievement timeline</p>
+                    <h2>Milestones that shaped my journey</h2>
+
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span>School Journey</span>
+                            <strong>GD Goenka Public School, Dakshineswar</strong>
+                            <p>Built discipline, confidence, and a strong foundation for leadership.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span>Football</span>
+                            <strong>First-ever school football trophy</strong>
+                            <p>Led the team with focus, planning, and match-day confidence.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span>Cricket</span>
+                            <strong>Back-to-back podium finishes</strong>
+                            <p>Contributed to consistent team performance through resilience and preparation.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span>Entrepreneurship</span>
+                            <strong>THE LAST DANCE farewell event</strong>
+                            <p>Managed planning, ticketing, vendors, venue coordination, and sales independently.</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span>Future</span>
+                            <strong>Engineering and AI ambition</strong>
+                            <p>Focused on building technical skill with the mindset of an athlete and captain.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel case-study-panel" id="case-study">
+                <div class="panel-inner">
+                    <p class="panel-label">Event case study</p>
+                    <h2>THE LAST DANCE - School Farewell Event</h2>
+                    <p>I solo managed and organised my school's unofficial farewell program, handling vendor negotiations, club manager coordination, decoration teams, ticket design, printing, sales, menu planning, and event execution.</p>
+
+                    <div class="case-grid">
+                        <div>
+                            <span>Venue</span>
+                            <strong>The Spirits</strong>
+                        </div>
+                        <div>
+                            <span>Date</span>
+                            <strong>December 23rd</strong>
+                        </div>
+                        <div>
+                            <span>Profit</span>
+                            <strong>₹20,000</strong>
+                        </div>
+                        <div>
+                            <span>Role</span>
+                            <strong>Solo organiser</strong>
+                        </div>
+                    </div>
+
+                    <div class="case-result">
+                        <h3>Result</h3>
+                        <p>The event generated strong buzz, delivered a premium farewell experience, and ended with a surplus profit after all expenses.</p>
+                    </div>
+
+                    <p class="support-text">Event handle: <a href="https://www.instagram.com/the_last_dance_2k25" target="_blank" rel="noopener">@the_last_dance_2k25</a></p>
+                </div>
+            </section>
+
+            <div class="row-grid">
+                <section class="panel" id="stress-busters">
+                    <div class="panel-inner">
+                        <p class="panel-label">Stress busters</p>
+                        <div class="pill-list">
+                            <a href="https://www.instagram.com/virat.kohli" target="_blank" rel="noopener" class="pill-link">@virat.kohli</a>
+                            <span>Competitive sports</span>
+                            <a href="https://open.spotify.com/search/samjhawan" target="_blank" rel="noopener" class="pill-link">Samjhawan - Spotify</a>
+                            <a href="https://open.spotify.com/search/ishq%20wala%20love" target="_blank" rel="noopener" class="pill-link">Ishq Wala Love - Spotify</a>
+                        </div>
+                        <p class="support-text">Music and sport help me recharge, stay motivated, and keep moving toward new goals.</p>
+                    </div>
+                </section>
+
+                <section class="panel hobbies-panel">
+                    <div class="panel-inner">
+                        <p class="panel-label">Hobbies</p>
+                        <h2>Cricket, football, gym, writing, and travel</h2>
+                        <div class="hobby-grid">
+                            <div class="hobby-card">Cricket</div>
+                            <div class="hobby-card">Football</div>
+                            <div class="hobby-card">Gym</div>
+                            <div class="hobby-card">Writing</div>
+                            <div class="hobby-card">Travelling</div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <section class="panel contact-panel" id="contact">
+                <div class="panel-inner">
+                    <p class="panel-label">Contact</p>
+                    <div class="contact-grid">
+                        <div>
+                            <h3>Email</h3>
+                            <a href="mailto:rangeshmishra9@gmail.com">rangeshmishra9@gmail.com</a>
+                        </div>
+                        <div>
+                            <h3>Instagram</h3>
+                            <a href="https://www.instagram.com/rangesh__mishra" target="_blank" rel="noopener">@rangesh__mishra</a>
+                        </div>
+                        <div>
+                            <h3>GitHub</h3>
+                            <a href="https://github.com/Rangesh64" target="_blank" rel="noopener">Rangesh64</a>
+                        </div>
+                        <div>
+                            <h3>Location</h3>
+                            <span>Kolkata, India</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+    <footer class="page-footer">
+        Crafted with ambition, sport, and future-focused energy.
+    </footer>
+
+    <script>
+        const themeToggle = document.getElementById("themeToggle");
+        const backToTop = document.getElementById("backToTop");
+        const counters = document.querySelectorAll(".counter");
+
+        themeToggle.addEventListener("click", () => {
+            document.body.classList.toggle("light-mode");
+            themeToggle.textContent = document.body.classList.contains("light-mode") ? "☾" : "☀";
+        });
+
+        window.addEventListener("scroll", () => {
+            backToTop.classList.toggle("show", window.scrollY > 500);
+        });
+
+        backToTop.addEventListener("click", () => {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        });
+
+        const runCounters = () => {
+            counters.forEach(counter => {
+                const target = Number(counter.dataset.target);
+                let current = 0;
+                const step = Math.max(1, Math.ceil(target / 45));
+
+                const update = () => {
+                    current += step;
+                    if (current >= target) {
+                        counter.textContent = target === 1 ? "1st" : target + "+";
+                        return;
+                    }
+                    counter.textContent = current;
+                    requestAnimationFrame(update);
+                };
+
+                update();
+            });
+        };
+
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    runCounters();
+                    observer.disconnect();
+                }
+            });
+        }, { threshold: 0.4 });
+
+        observer.observe(document.querySelector(".stats-grid"));
+    </script>
+</body>
+</html>
